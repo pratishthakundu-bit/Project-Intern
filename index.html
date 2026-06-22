@@ -1,7 +1,7 @@
-<html data-type="html" data-identifier="5838e541-a47b-4fe3-8db4-3ac13d87abff" data-title="InternBridge — Scroll Presentation" data-version="3" width="1280" height="800"><head>
+<html data-type="html" data-identifier="5838e541-a47b-4fe3-8db4-3ac13d87abff" data-title="InternBridge — Scroll Presentation" data-version="4" width="1280" height="800"><head>
 <meta charset="UTF-8">
 <title>InternBridge — Pitch</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Fraunces:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600;8..60,700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #FAFAF7;
@@ -12,12 +12,12 @@
     --line: #E5E2D9;
     --accent: #2D5BFF;
     --accent-soft: #E8EEFF;
-    --warm: #E8843B;
-    --warm-soft: #FCEEDE;
+    --warm: #B8854A;
+    --warm-soft: #F5EDDF;
     --green: #2F7D5B;
     --green-soft: #E3F1EA;
-    --purple: #7C3AED;
-    --purple-soft: #F3E8FF;
+    --purple: #5B47B3;
+    --purple-soft: #ECE8F7;
     --card: #FFFFFF;
     --shadow: 0 1px 2px rgba(20,20,40,.04), 0 8px 24px rgba(20,20,40,.06);
   }
@@ -25,11 +25,12 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body {
-    font-family: 'Inter', -apple-system, sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     background: var(--bg);
     color: var(--ink);
     -webkit-font-smoothing: antialiased;
     line-height: 1.5;
+    font-feature-settings: 'ss01', 'cv11';
   }
 
   .progress {
@@ -69,17 +70,17 @@
   .topbrand {
     position: fixed; top: 24px; left: 32px; z-index: 50;
     display: flex; align-items: center; gap: 10px;
-    font-weight: 700; font-size: 15px; letter-spacing: -.01em;
+    font-weight: 600; font-size: 14px; letter-spacing: .02em;
     background: rgba(250,250,247,.85); backdrop-filter: blur(10px);
     padding: 8px 16px 8px 10px; border-radius: 100px;
     border: 1px solid var(--line);
   }
-  .brand-dot {
-    width: 22px; height: 22px; border-radius: 6px;
+  .brand-mark {
+    width: 22px; height: 22px; border-radius: 5px;
     background: linear-gradient(135deg, var(--accent), var(--green));
     position: relative;
   }
-  .brand-dot::after {
+  .brand-mark::after {
     content: ''; position: absolute; inset: 5px;
     background: var(--bg); border-radius: 2px;
   }
@@ -94,9 +95,10 @@
     margin-bottom: 24px;
   }
   .section-num {
-    font-family: 'Fraunces', serif;
+    font-family: 'Source Serif 4', Georgia, serif;
     font-size: 14px; font-weight: 500; color: var(--muted);
     letter-spacing: .15em;
+    font-variant-numeric: tabular-nums;
   }
   .section-line {
     width: 40px; height: 1px; background: var(--line);
@@ -104,27 +106,31 @@
 
   .eyebrow {
     display: inline-flex; align-items: center; gap: 8px;
-    font-size: 11px; font-weight: 600; letter-spacing: .15em;
+    font-size: 11px; font-weight: 600; letter-spacing: .18em;
     text-transform: uppercase; color: var(--accent);
-    padding: 6px 12px; background: var(--accent-soft);
+    padding: 6px 14px; background: var(--accent-soft);
     border-radius: 100px;
   }
   .eyebrow.warm { color: var(--warm); background: var(--warm-soft); }
   .eyebrow.green { color: var(--green); background: var(--green-soft); }
   .eyebrow.purple { color: var(--purple); background: var(--purple-soft); }
+  .eyebrow .dot {
+    width: 4px; height: 4px; border-radius: 50%;
+    background: currentColor;
+  }
 
   h1.hero {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(60px, 8vw, 110px); font-weight: 500;
-    line-height: .95; letter-spacing: -.03em;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: clamp(60px, 8vw, 104px); font-weight: 400;
+    line-height: 1; letter-spacing: -.025em;
     margin: 24px 0;
   }
   h1.hero em { font-style: italic; color: var(--accent); font-weight: 400; }
 
   h2.section-title {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(40px, 5vw, 60px); font-weight: 500;
-    line-height: 1.05; letter-spacing: -.02em;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: clamp(38px, 4.8vw, 56px); font-weight: 400;
+    line-height: 1.1; letter-spacing: -.02em;
     margin: 16px 0 20px; max-width: 1000px;
   }
   h2.section-title em { font-style: italic; color: var(--accent); }
@@ -133,8 +139,18 @@
   h2.section-title.purple em { color: var(--purple); }
 
   p.lead {
-    font-size: 19px; line-height: 1.6; color: var(--ink-soft);
+    font-size: 18px; line-height: 1.65; color: var(--ink-soft);
     max-width: 820px; margin-bottom: 40px;
+    font-weight: 400;
+  }
+
+  /* SVG Icon helper */
+  .icon {
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .icon svg {
+    width: 22px; height: 22px;
+    stroke-width: 1.5;
   }
 
   /* HERO */
@@ -152,31 +168,32 @@
     opacity: .9; pointer-events: none;
   }
   .hero-tag {
-    font-size: 13px; letter-spacing: .15em; text-transform: uppercase;
+    font-size: 12px; letter-spacing: .2em; text-transform: uppercase;
     color: var(--muted); font-weight: 500; margin-bottom: 8px;
   }
   .hero-subtitle {
-    font-size: 22px; color: var(--ink-soft); max-width: 640px;
-    line-height: 1.5; margin-bottom: 40px;
+    font-size: 21px; color: var(--ink-soft); max-width: 660px;
+    line-height: 1.55; margin-bottom: 40px; font-weight: 400;
   }
   .hero-quickfacts {
-    display: flex; gap: 32px; flex-wrap: wrap;
+    display: flex; gap: 40px; flex-wrap: wrap;
     margin-top: 60px;
   }
-  .quickfact { display: flex; flex-direction: column; gap: 4px; }
+  .quickfact { display: flex; flex-direction: column; gap: 6px; }
   .quickfact .num {
-    font-family: 'Fraunces', serif;
-    font-size: 36px; font-weight: 500; color: var(--ink);
-    line-height: 1;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 38px; font-weight: 400; color: var(--ink);
+    line-height: 1; letter-spacing: -.02em;
   }
   .quickfact .lbl {
-    font-size: 13px; color: var(--muted); letter-spacing: .05em;
+    font-size: 12px; color: var(--muted); letter-spacing: .03em;
+    font-weight: 500;
   }
   .scroll-cue {
     position: absolute; bottom: 40px; left: 100px;
     display: flex; align-items: center; gap: 10px;
-    font-size: 12px; color: var(--muted); letter-spacing: .12em;
-    text-transform: uppercase; font-weight: 500;
+    font-size: 11px; color: var(--muted); letter-spacing: .2em;
+    text-transform: uppercase; font-weight: 600;
   }
   .scroll-cue .line {
     width: 1px; height: 32px; background: var(--ink);
@@ -195,55 +212,58 @@
   }
   .pain-card {
     background: var(--card); border: 1px solid var(--line);
-    border-radius: 14px; padding: 26px; transition: all .3s;
+    border-radius: 14px; padding: 28px; transition: all .3s;
   }
   .pain-card:hover {
     transform: translateY(-4px); box-shadow: var(--shadow);
     border-color: var(--accent);
   }
   .pain-icon {
-    width: 42px; height: 42px; border-radius: 11px;
-    background: var(--accent-soft); display: flex; align-items: center;
-    justify-content: center; margin-bottom: 18px;
-    font-size: 22px;
+    width: 44px; height: 44px; border-radius: 11px;
+    background: var(--accent-soft); color: var(--accent);
+    display: flex; align-items: center;
+    justify-content: center; margin-bottom: 20px;
   }
+  .pain-icon svg { width: 22px; height: 22px; }
   .pain-card h3 {
-    font-size: 17px; font-weight: 600; margin-bottom: 8px;
-    line-height: 1.3;
+    font-size: 16px; font-weight: 600; margin-bottom: 8px;
+    line-height: 1.3; letter-spacing: -.01em;
   }
   .pain-card p {
-    font-size: 14px; color: var(--ink-soft); line-height: 1.55;
+    font-size: 13.5px; color: var(--ink-soft); line-height: 1.6;
   }
   .result-bar {
-    margin-top: 24px; padding: 22px 28px;
+    margin-top: 24px; padding: 24px 28px;
     background: var(--card); border: 1px solid var(--line);
-    border-left: 4px solid var(--accent);
+    border-left: 3px solid var(--accent);
     border-radius: 14px;
-    display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+    display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
   }
   .result-bar .label {
-    font-size: 11px; letter-spacing: .15em; text-transform: uppercase;
+    font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
     color: var(--accent); font-weight: 700;
+    flex-shrink: 0;
   }
   .result-bar .text {
-    font-size: 16px; font-weight: 400; line-height: 1.5; color: var(--ink-soft);
+    font-size: 16px; font-weight: 400; line-height: 1.55; color: var(--ink-soft);
   }
 
   /* SOLUTION */
   .solution-section { background: var(--bg); }
   .principle-banner {
     background: var(--card); border: 1px solid var(--line);
-    border-radius: 18px; padding: 32px 40px;
-    display: flex; align-items: center; gap: 28px;
+    border-radius: 18px; padding: 36px 40px;
+    display: flex; align-items: center; gap: 32px;
     margin: 16px 0 40px;
   }
   .principle-icon {
-    font-family: 'Fraunces', serif; font-size: 64px;
+    font-family: 'Source Serif 4', Georgia, serif; font-size: 72px;
     color: var(--accent); line-height: .6; flex-shrink: 0;
+    font-style: italic;
   }
   .principle-text {
-    font-family: 'Fraunces', serif;
-    font-size: 24px; line-height: 1.3; font-weight: 400;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 24px; line-height: 1.35; font-weight: 400;
     color: var(--ink); letter-spacing: -.01em;
   }
   .principle-text .accent { color: var(--accent); font-style: italic; }
@@ -254,30 +274,31 @@
   }
   .portal {
     background: var(--card); border: 1px solid var(--line);
-    border-radius: 18px; padding: 32px; position: relative;
+    border-radius: 18px; padding: 34px; position: relative;
     transition: all .3s;
   }
   .portal:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
   .portal-tag {
     display: inline-block; padding: 5px 12px;
     background: var(--accent-soft); color: var(--accent);
-    font-size: 11px; font-weight: 600; letter-spacing: .1em;
-    text-transform: uppercase; border-radius: 100px; margin-bottom: 14px;
+    font-size: 10px; font-weight: 700; letter-spacing: .15em;
+    text-transform: uppercase; border-radius: 100px; margin-bottom: 16px;
   }
   .portal.manager .portal-tag { background: var(--green-soft); color: var(--green); }
   .portal h3 {
-    font-family: 'Fraunces', serif;
-    font-size: 28px; font-weight: 500; margin-bottom: 8px;
-    letter-spacing: -.01em;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 28px; font-weight: 400; margin-bottom: 10px;
+    letter-spacing: -.015em;
   }
   .portal .desc {
-    font-size: 14px; color: var(--ink-soft); margin-bottom: 18px;
-    line-height: 1.5;
+    font-size: 14px; color: var(--ink-soft); margin-bottom: 20px;
+    line-height: 1.55;
   }
   .portal ul { list-style: none; }
   .portal ul li {
-    padding: 9px 0; border-top: 1px solid var(--line);
-    font-size: 13.5px; display: flex; align-items: center; gap: 10px;
+    padding: 10px 0; border-top: 1px solid var(--line);
+    font-size: 13.5px; display: flex; align-items: center; gap: 12px;
+    color: var(--ink);
   }
   .portal ul li::before {
     content: ''; width: 5px; height: 5px; border-radius: 50%;
@@ -293,39 +314,41 @@
   }
   .feat {
     background: var(--card); border: 1px solid var(--line);
-    border-radius: 14px; padding: 22px; transition: all .3s;
+    border-radius: 14px; padding: 24px; transition: all .3s;
   }
   .feat:hover {
     border-color: var(--accent);
     transform: translateY(-3px); box-shadow: var(--shadow);
   }
   .feat-icon {
-    width: 42px; height: 42px; border-radius: 11px;
-    background: var(--accent-soft); display: flex;
-    align-items: center; justify-content: center;
-    font-size: 22px; margin-bottom: 14px;
+    width: 44px; height: 44px; border-radius: 11px;
+    background: var(--accent-soft); color: var(--accent);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 16px;
   }
-  .feat:nth-child(2) .feat-icon { background: var(--warm-soft); }
-  .feat:nth-child(3) .feat-icon { background: var(--green-soft); }
-  .feat:nth-child(4) .feat-icon { background: var(--purple-soft); }
+  .feat-icon svg { width: 22px; height: 22px; }
+  .feat:nth-child(2) .feat-icon { background: var(--warm-soft); color: var(--warm); }
+  .feat:nth-child(3) .feat-icon { background: var(--green-soft); color: var(--green); }
+  .feat:nth-child(4) .feat-icon { background: var(--purple-soft); color: var(--purple); }
   .feat h3 {
     font-size: 15px; font-weight: 600; margin-bottom: 8px;
     display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    letter-spacing: -.01em;
   }
   .byok-tag {
     font-size: 9px; padding: 2px 7px; background: var(--accent);
-    color: #fff; border-radius: 100px; letter-spacing: .08em;
+    color: #fff; border-radius: 100px; letter-spacing: .1em;
     font-weight: 700;
   }
   .feat p {
-    font-size: 13px; color: var(--ink-soft); line-height: 1.55;
+    font-size: 13px; color: var(--ink-soft); line-height: 1.6;
   }
 
   .phases-block { margin-top: 30px; }
   .phases-heading {
-    font-family: 'Fraunces', serif;
-    font-size: 26px; font-weight: 500;
-    margin-bottom: 18px; letter-spacing: -.01em;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 26px; font-weight: 400;
+    margin-bottom: 22px; letter-spacing: -.01em;
   }
   .phases-heading em { font-style: italic; color: var(--green); }
   .timeline-track {
@@ -340,38 +363,39 @@
   .phase {
     position: relative; z-index: 2;
     background: var(--card); border: 1px solid var(--line);
-    border-radius: 14px; padding: 22px; padding-top: 60px;
+    border-radius: 14px; padding: 24px; padding-top: 60px;
   }
   .phase-dot {
-    position: absolute; top: 0; left: 22px;
+    position: absolute; top: 0; left: 24px;
     transform: translateY(-50%);
     width: 44px; height: 44px; border-radius: 50%;
     background: var(--card); border: 2px solid var(--accent);
     display: flex; align-items: center; justify-content: center;
-    font-weight: 700; color: var(--accent);
-    font-family: 'Fraunces', serif; font-size: 16px;
+    font-weight: 500; color: var(--accent);
+    font-family: 'Source Serif 4', Georgia, serif; font-size: 15px;
+    font-variant-numeric: tabular-nums;
   }
   .phase:nth-child(2) .phase-dot { border-color: var(--warm); color: var(--warm); }
   .phase:nth-child(3) .phase-dot { border-color: var(--green); color: var(--green); }
   .phase h4 {
-    font-family: 'Fraunces', serif;
-    font-size: 22px; font-weight: 500; margin-bottom: 4px;
-    letter-spacing: -.01em;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 22px; font-weight: 400; margin-bottom: 6px;
+    letter-spacing: -.015em;
   }
   .phase .duration {
-    font-size: 11px; color: var(--muted); letter-spacing: .12em;
-    text-transform: uppercase; font-weight: 600; margin-bottom: 10px;
+    font-size: 10px; color: var(--muted); letter-spacing: .15em;
+    text-transform: uppercase; font-weight: 700; margin-bottom: 12px;
   }
   .phase .actions {
-    font-size: 13px; color: var(--ink-soft); line-height: 1.55;
+    font-size: 13px; color: var(--ink-soft); line-height: 1.6;
   }
   .transition-note {
-    margin-top: 16px; padding: 14px 20px;
+    margin-top: 16px; padding: 16px 22px;
     background: var(--card); border: 1px dashed var(--line);
     border-radius: 10px; font-size: 13px; color: var(--ink-soft);
-    text-align: center;
+    text-align: center; line-height: 1.55;
   }
-  .transition-note strong { color: var(--ink); }
+  .transition-note strong { color: var(--ink); font-weight: 600; }
 
   /* TECH + SECURITY */
   .tech-section { background: var(--bg); }
@@ -391,47 +415,52 @@
   .tech-card:hover {
     transform: translateY(-2px); border-color: var(--accent);
   }
-  .tech-emoji {
-    font-size: 26px; flex-shrink: 0;
+  .tech-icon {
+    flex-shrink: 0;
     width: 44px; height: 44px; border-radius: 10px;
-    background: var(--bg-soft);
+    background: var(--bg-soft); color: var(--ink);
     display: flex; align-items: center; justify-content: center;
   }
+  .tech-icon svg { width: 20px; height: 20px; }
   .tech-info { flex: 1; min-width: 0; }
   .tech-layer {
-    font-size: 10px; color: var(--muted); letter-spacing: .12em;
-    text-transform: uppercase; font-weight: 600; margin-bottom: 2px;
+    font-size: 10px; color: var(--muted); letter-spacing: .15em;
+    text-transform: uppercase; font-weight: 700; margin-bottom: 3px;
   }
   .tech-tool {
-    font-size: 14px; font-weight: 600; margin-bottom: 2px;
+    font-size: 14px; font-weight: 600; margin-bottom: 3px;
+    letter-spacing: -.01em;
   }
   .tech-cost {
     font-size: 11px; color: var(--green); font-weight: 600;
+    letter-spacing: .02em;
   }
 
   .security-panel {
     background: var(--ink); color: #fff;
-    border-radius: 18px; padding: 32px;
+    border-radius: 18px; padding: 34px;
   }
   .security-panel h3 {
-    font-family: 'Fraunces', serif;
-    font-size: 24px; font-weight: 500; margin-bottom: 6px;
-    letter-spacing: -.01em;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 26px; font-weight: 400; margin-bottom: 8px;
+    letter-spacing: -.015em;
   }
   .security-panel .sub {
-    font-size: 13px; color: #B8BFC9; margin-bottom: 22px;
+    font-size: 13px; color: #B8BFC9; margin-bottom: 24px;
+    line-height: 1.5;
   }
   .sec-list { list-style: none; }
   .sec-list li {
-    padding: 11px 0; border-top: 1px solid rgba(255,255,255,.08);
+    padding: 12px 0; border-top: 1px solid rgba(255,255,255,.08);
     font-size: 13px; display: flex; gap: 12px; align-items: flex-start;
-    line-height: 1.5;
+    line-height: 1.55;
   }
   .sec-list li:first-child { border-top: none; }
   .sec-icon {
     color: var(--warm); flex-shrink: 0; font-weight: 700;
     margin-top: 1px;
   }
+  .sec-list strong { font-weight: 600; }
 
   /* IMPACT */
   .impact-section { background: var(--bg-soft); padding-bottom: 120px; }
@@ -441,7 +470,7 @@
   }
   .impact-card {
     background: var(--card); border: 1px solid var(--line);
-    border-radius: 18px; padding: 30px; display: flex;
+    border-radius: 18px; padding: 32px; display: flex;
     flex-direction: column; transition: all .3s;
     position: relative; overflow: hidden;
   }
@@ -453,18 +482,18 @@
   .impact-card:nth-child(3)::before { background: var(--purple); }
   .impact-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
   .impact-role {
-    font-size: 11px; letter-spacing: .15em; text-transform: uppercase;
-    color: var(--muted); font-weight: 700; margin-bottom: 6px;
+    font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
+    color: var(--muted); font-weight: 700; margin-bottom: 8px;
   }
   .impact-card h3 {
-    font-family: 'Fraunces', serif;
-    font-size: 26px; font-weight: 500; margin-bottom: 18px;
-    letter-spacing: -.01em;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 26px; font-weight: 400; margin-bottom: 20px;
+    letter-spacing: -.015em;
   }
   .impact-list { list-style: none; flex: 1; }
   .impact-list li {
-    padding: 11px 0; border-top: 1px solid var(--line);
-    font-size: 13.5px; line-height: 1.5; display: flex; gap: 10px;
+    padding: 12px 0; border-top: 1px solid var(--line);
+    font-size: 13.5px; line-height: 1.55; display: flex; gap: 12px;
     align-items: flex-start;
   }
   .impact-list li:first-child { border-top: none; padding-top: 0; }
@@ -476,25 +505,25 @@
   .impact-card:nth-child(3) .impact-check { color: var(--purple); }
 
   .closing-block {
-    text-align: center; padding: 40px 0 20px;
+    text-align: center; padding: 48px 0 20px;
     border-top: 1px solid var(--line);
   }
   .closing-block h2 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(38px, 4.5vw, 56px); font-weight: 500;
-    line-height: 1.1; letter-spacing: -.02em;
-    margin-bottom: 16px; max-width: 900px;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: clamp(36px, 4.5vw, 54px); font-weight: 400;
+    line-height: 1.15; letter-spacing: -.02em;
+    margin-bottom: 18px; max-width: 900px;
     margin-left: auto; margin-right: auto;
   }
   .closing-block h2 em { font-style: italic; color: var(--accent); }
   .closing-block .tagline {
-    font-size: 17px; color: var(--ink-soft); max-width: 600px;
-    margin: 0 auto 40px; line-height: 1.55;
+    font-size: 17px; color: var(--ink-soft); max-width: 620px;
+    margin: 0 auto 44px; line-height: 1.6;
   }
   .signature {
     display: inline-flex; align-items: center; gap: 14px;
-    font-size: 12px; color: var(--muted); letter-spacing: .12em;
-    text-transform: uppercase; font-weight: 600;
+    font-size: 11px; color: var(--muted); letter-spacing: .2em;
+    text-transform: uppercase; font-weight: 700;
   }
   .signature .line {
     width: 36px; height: 1px; background: var(--line);
@@ -525,7 +554,7 @@
 <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
 
 <div class="topbrand">
-  <div class="brand-dot"></div>
+  <div class="brand-mark"></div>
   InternBridge
 </div>
 
@@ -543,17 +572,17 @@
   <div class="hero-shape"></div>
   <div class="hero-shape-2"></div>
   <div style="position: relative; z-index: 2;">
-    <div class="hero-tag fade-in">An Intern Onboarding &amp; Knowledge Portal · v1.0 · June 2026</div>
+    <div class="hero-tag fade-in">An Intern Onboarding &amp; Knowledge Portal &nbsp;·&nbsp; v1.0 &nbsp;·&nbsp; June 2026</div>
     <h1 class="hero fade-in delay-1" id="hero-title">A bridge for<br><em>better beginnings.</em></h1>
     <p class="hero-subtitle fade-in delay-2">A supportive web-based portal that complements human mentorship — giving interns structure, managers visibility, and organisations a way to preserve and share what they know.</p>
 
     <div class="hero-quickfacts fade-in delay-3">
       <div class="quickfact">
-        <div class="num">2</div>
+        <div class="num">02</div>
         <div class="lbl">Portals — one connected system</div>
       </div>
       <div class="quickfact">
-        <div class="num">3</div>
+        <div class="num">03</div>
         <div class="lbl">Guided phases of growth</div>
       </div>
       <div class="quickfact">
@@ -577,29 +606,37 @@
   <div class="section-meta fade-in">
     <span class="section-num">01</span>
     <span class="section-line"></span>
-    <span class="eyebrow">✦ The Gap</span>
+    <span class="eyebrow"><span class="dot"></span>The Gap</span>
   </div>
   <h2 class="section-title fade-in delay-1" id="problem-title">Between Day 1 and the first contribution, <em>there's a quiet gap.</em></h2>
   <p class="lead fade-in delay-2" id="problem-lead">Even in well-run organisations, the first weeks of an internship sit in a structural in-between. Teams are deep in delivery, interns are eager to contribute, and the bridge between them often has to be built informally — one conversation at a time. InternBridge is designed to support that bridge, not replace it.</p>
 
   <div class="problem-grid">
     <div class="pain-card fade-in">
-      <div class="pain-icon">🧭</div>
+      <div class="pain-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><polygon points="14.5 9.5 12 16 9.5 14.5 12 8"></polygon></svg>
+      </div>
       <h3 id="pain1">Unstructured first days</h3>
       <p>Without a shared roadmap, interns can feel uncertain about where to begin or what to focus on.</p>
     </div>
     <div class="pain-card fade-in delay-1">
-      <div class="pain-icon">💬</div>
+      <div class="pain-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+      </div>
       <h3 id="pain2">Knowledge lives in conversations</h3>
       <p>The same helpful context gets shared verbally each batch — valuable, but hard to scale or revisit.</p>
     </div>
     <div class="pain-card fade-in delay-2">
-      <div class="pain-icon">🧠</div>
+      <div class="pain-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+      </div>
       <h3 id="pain3">Institutional memory</h3>
       <p>Years of process and nuance live in people's heads — a precious resource that deserves a home.</p>
     </div>
     <div class="pain-card fade-in delay-3">
-      <div class="pain-icon">👀</div>
+      <div class="pain-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+      </div>
       <h3 id="pain4">A visibility gap</h3>
       <p>Without a shared view of progress, it's harder for everyone to stay aligned and supportive.</p>
     </div>
@@ -616,7 +653,7 @@
   <div class="section-meta fade-in">
     <span class="section-num">02</span>
     <span class="section-line"></span>
-    <span class="eyebrow">✦ The Bridge</span>
+    <span class="eyebrow"><span class="dot"></span>The Bridge</span>
   </div>
   <h2 class="section-title fade-in delay-1" id="solution-title">A supportive layer, <em>built to help.</em></h2>
   <p class="lead fade-in delay-2" id="solution-lead">InternBridge is a web-based portal with two thoughtfully designed interfaces — one for interns, one for managers — that together structure the internship from Day 1 while leaving the human relationship at its centre.</p>
@@ -630,7 +667,7 @@
 
   <div class="portals">
     <div class="portal intern fade-in delay-1">
-      <span class="portal-tag">For Interns · A Daily Companion</span>
+      <span class="portal-tag">For Interns &nbsp;·&nbsp; A Daily Companion</span>
       <h3 id="intern-portal">Intern Portal</h3>
       <p class="desc">A self-guided home base that supports interns throughout their journey.</p>
       <ul>
@@ -643,7 +680,7 @@
       </ul>
     </div>
     <div class="portal manager fade-in delay-2">
-      <span class="portal-tag">For Managers · A Supportive Layer</span>
+      <span class="portal-tag">For Managers &nbsp;·&nbsp; A Supportive Layer</span>
       <h3 id="manager-portal">Manager Portal</h3>
       <p class="desc">A tool that supports managers — designed to amplify their guidance, not replace it.</p>
       <ul>
@@ -663,28 +700,36 @@
   <div class="section-meta fade-in">
     <span class="section-num">03</span>
     <span class="section-line"></span>
-    <span class="eyebrow purple">✦ How It Works</span>
+    <span class="eyebrow purple"><span class="dot"></span>How It Works</span>
   </div>
   <h2 class="section-title purple fade-in delay-1" id="features-title">Four supportive features. <em>Three guided phases.</em></h2>
 
   <div class="features-grid">
     <div class="feat fade-in">
-      <div class="feat-icon">🗺️</div>
+      <div class="feat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon><line x1="8" y1="2" x2="8" y2="18"></line><line x1="16" y1="6" x2="16" y2="22"></line></svg>
+      </div>
       <h3 id="feat1">Training Roadmap</h3>
       <p>A week-by-week plan pre-loaded by the manager. Tagged Video, Reading, Task, or Meeting — fully editable anytime without disrupting intern progress.</p>
     </div>
     <div class="feat fade-in delay-1">
-      <div class="feat-icon">📚</div>
+      <div class="feat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+      </div>
       <h3 id="feat2">Knowledge Bank</h3>
       <p>A structured, searchable reference built from one uploaded document — a living home for departments, processes, and terminology.</p>
     </div>
     <div class="feat fade-in delay-2">
-      <div class="feat-icon">🤖</div>
+      <div class="feat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l1.5 4.5L18 8l-4.5 1.5L12 14l-1.5-4.5L6 8l4.5-1.5L12 2z"></path><path d="M19 14l.75 2.25L22 17l-2.25.75L19 20l-.75-2.25L16 17l2.25-.75L19 14z"></path><path d="M5 14l.75 2.25L8 17l-2.25.75L5 20l-.75-2.25L2 17l2.25-.75L5 14z"></path></svg>
+      </div>
       <h3 id="feat3">AI Assistant <span class="byok-tag">BYOK</span></h3>
       <p>Answers from the knowledge bank when it can, general AI when it should, and honestly says "I don't know" when company info is missing — never fabricates.</p>
     </div>
     <div class="feat fade-in delay-3">
-      <div class="feat-icon">✦</div>
+      <div class="feat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+      </div>
       <h3 id="feat4">AI Project Feedback</h3>
       <p>On submission, AI offers structured mentorship-style feedback — strengths, growth areas, one actionable tip. A complement to manager input, not a substitute.</p>
     </div>
@@ -724,7 +769,7 @@
   <div class="section-meta fade-in">
     <span class="section-num">04</span>
     <span class="section-line"></span>
-    <span class="eyebrow">✦ Built On</span>
+    <span class="eyebrow"><span class="dot"></span>Built On</span>
   </div>
   <h2 class="section-title fade-in delay-1" id="tech-title">Modern, lean, <em>and free to run.</em></h2>
   <p class="lead fade-in delay-2" id="tech-lead">Built entirely on free-tier and open-source tools — the only paid component is the organisation's own Claude API key (BYOK), stored encrypted and never visible to interns. Low-overhead by design.</p>
@@ -732,7 +777,9 @@
   <div class="tech-wrap">
     <div class="tech-grid">
       <div class="tech-card fade-in">
-        <div class="tech-emoji">⚛️</div>
+        <div class="tech-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+        </div>
         <div class="tech-info">
           <div class="tech-layer">Frontend</div>
           <div class="tech-tool">React.js</div>
@@ -740,7 +787,9 @@
         </div>
       </div>
       <div class="tech-card fade-in delay-1">
-        <div class="tech-emoji">🗄️</div>
+        <div class="tech-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+        </div>
         <div class="tech-info">
           <div class="tech-layer">Backend / DB</div>
           <div class="tech-tool">Supabase</div>
@@ -748,7 +797,9 @@
         </div>
       </div>
       <div class="tech-card fade-in delay-2">
-        <div class="tech-emoji">🧠</div>
+        <div class="tech-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l1.5 4.5L18 8l-4.5 1.5L12 14l-1.5-4.5L6 8l4.5-1.5L12 2z"></path><path d="M19 14l.75 2.25L22 17l-2.25.75L19 20l-.75-2.25L16 17l2.25-.75L19 14z"></path></svg>
+        </div>
         <div class="tech-info">
           <div class="tech-layer">AI Layer</div>
           <div class="tech-tool">Claude API</div>
@@ -756,7 +807,9 @@
         </div>
       </div>
       <div class="tech-card fade-in delay-3">
-        <div class="tech-emoji">📄</div>
+        <div class="tech-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="9" y1="13" x2="15" y2="13"></line><line x1="9" y1="17" x2="15" y2="17"></line></svg>
+        </div>
         <div class="tech-info">
           <div class="tech-layer">PDF Export</div>
           <div class="tech-tool">jsPDF</div>
@@ -764,7 +817,9 @@
         </div>
       </div>
       <div class="tech-card fade-in delay-3">
-        <div class="tech-emoji">🚀</div>
+        <div class="tech-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg>
+        </div>
         <div class="tech-info">
           <div class="tech-layer">Hosting</div>
           <div class="tech-tool">Vercel / Netlify</div>
@@ -772,7 +827,9 @@
         </div>
       </div>
       <div class="tech-card fade-in delay-3">
-        <div class="tech-emoji">🔐</div>
+        <div class="tech-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+        </div>
         <div class="tech-info">
           <div class="tech-layer">Auth</div>
           <div class="tech-tool">Supabase Auth</div>
@@ -785,11 +842,11 @@
       <h3 id="security-title">Trust by Design</h3>
       <div class="sub">Built with the right protections for an onboarding tool — thoughtful, not heavy-handed.</div>
       <ul class="sec-list">
-        <li><span class="sec-icon">→</span><span><strong>Invite-only access.</strong> No public sign-up — only manager-created accounts can log in.</span></li>
-        <li><span class="sec-icon">→</span><span><strong>Session expiry.</strong> Sessions time out after inactivity (default 30 mins, configurable).</span></li>
-        <li><span class="sec-icon">→</span><span><strong>Data isolation.</strong> Interns see only their own data; journals stay private — even from the manager.</span></li>
-        <li><span class="sec-icon">→</span><span><strong>Encrypted API key.</strong> The BYOK key is encrypted and never surfaced to interns.</span></li>
-        <li><span class="sec-icon">→</span><span><strong>Automatic version history.</strong> Every content change is safely logged — no manual effort.</span></li>
+        <li><span class="sec-icon">—</span><span><strong>Invite-only access.</strong> No public sign-up — only manager-created accounts can log in.</span></li>
+        <li><span class="sec-icon">—</span><span><strong>Session expiry.</strong> Sessions time out after inactivity (default 30 mins, configurable).</span></li>
+        <li><span class="sec-icon">—</span><span><strong>Data isolation.</strong> Interns see only their own data; journals stay private — even from the manager.</span></li>
+        <li><span class="sec-icon">—</span><span><strong>Encrypted API key.</strong> The BYOK key is encrypted and never surfaced to interns.</span></li>
+        <li><span class="sec-icon">—</span><span><strong>Automatic version history.</strong> Every content change is safely logged — no manual effort.</span></li>
       </ul>
     </div>
   </div>
@@ -800,7 +857,7 @@
   <div class="section-meta fade-in">
     <span class="section-num">05</span>
     <span class="section-line"></span>
-    <span class="eyebrow green">✦ The Value</span>
+    <span class="eyebrow green"><span class="dot"></span>The Value</span>
   </div>
   <h2 class="section-title green fade-in delay-1" id="impact-title">Value that <em>compounds for everyone.</em></h2>
   <p class="lead fade-in delay-2" id="impact-lead">A single thoughtful setup creates lasting value across three audiences — clearer growth for interns, supportive structure for managers, and a knowledge asset that strengthens the organisation over time.</p>
@@ -810,40 +867,40 @@
       <div class="impact-role">For the Intern</div>
       <h3 id="impact-intern">Clarity &amp; Confidence</h3>
       <ul class="impact-list">
-        <li><span class="impact-check">→</span><span>Clarity and direction from Day 1</span></li>
-        <li><span class="impact-check">→</span><span>Self-service answers, available 24/7</span></li>
-        <li><span class="impact-check">→</span><span>A permanent learning record (PDF journal)</span></li>
-        <li><span class="impact-check">→</span><span>Timely, structured project feedback</span></li>
+        <li><span class="impact-check">—</span><span>Clarity and direction from Day 1</span></li>
+        <li><span class="impact-check">—</span><span>Self-service answers, available 24/7</span></li>
+        <li><span class="impact-check">—</span><span>A permanent learning record (PDF journal)</span></li>
+        <li><span class="impact-check">—</span><span>Timely, structured project feedback</span></li>
       </ul>
     </div>
     <div class="impact-card fade-in delay-1">
       <div class="impact-role">For the Manager</div>
       <h3 id="impact-manager">A Supportive Partner</h3>
       <ul class="impact-list">
-        <li><span class="impact-check">→</span><span>A foundation that supports every intern batch</span></li>
-        <li><span class="impact-check">→</span><span>Gentle, at-a-glance visibility into progress</span></li>
-        <li><span class="impact-check">→</span><span>More room for meaningful mentorship moments</span></li>
-        <li><span class="impact-check">→</span><span>AI feedback summaries to complement guidance</span></li>
+        <li><span class="impact-check">—</span><span>A foundation that supports every intern batch</span></li>
+        <li><span class="impact-check">—</span><span>Gentle, at-a-glance visibility into progress</span></li>
+        <li><span class="impact-check">—</span><span>More room for meaningful mentorship moments</span></li>
+        <li><span class="impact-check">—</span><span>AI feedback summaries to complement guidance</span></li>
       </ul>
     </div>
     <div class="impact-card fade-in delay-2">
       <div class="impact-role">For the Organisation</div>
       <h3 id="impact-org">Knowledge That Lasts</h3>
       <ul class="impact-list">
-        <li><span class="impact-check">→</span><span>Smoother ramp-up, every cohort</span></li>
-        <li><span class="impact-check">→</span><span>Institutional knowledge — documented &amp; reusable</span></li>
-        <li><span class="impact-check">→</span><span>A modern, professional onboarding experience</span></li>
-        <li><span class="impact-check">→</span><span>Scales gracefully across teams and time</span></li>
+        <li><span class="impact-check">—</span><span>Smoother ramp-up, every cohort</span></li>
+        <li><span class="impact-check">—</span><span>Institutional knowledge — documented &amp; reusable</span></li>
+        <li><span class="impact-check">—</span><span>A modern, professional onboarding experience</span></li>
+        <li><span class="impact-check">—</span><span>Scales gracefully across teams and time</span></li>
       </ul>
     </div>
   </div>
 
   <div class="closing-block fade-in">
     <h2 id="closing-title">Built to bridge a real gap, <em>thoughtfully.</em></h2>
-    <p class="tagline" id="closing-tagline">InternBridge is designed to handle the structured ~80% of onboarding — so the human, nuanced 20% can shine even brighter.</p>
+    <p class="tagline" id="closing-tagline">InternBridge is designed to handle the structured side of onboarding — so the human, nuanced side can shine even brighter.</p>
     <div class="signature">
       <span class="line"></span>
-      <span>Thank You · Questions Welcome</span>
+      <span>Thank You &nbsp;·&nbsp; Questions Welcome</span>
       <span class="line"></span>
     </div>
   </div>
@@ -885,7 +942,7 @@
       if (entry.isIntersecting) entry.target.classList.add('visible');
     });
   }, { threshold: 0.15 });
-fadeEls.forEach(el => observer.observe(el));
+  fadeEls.forEach(el => observer.observe(el));
 
   document.querySelectorAll('#hero .fade-in').forEach(el => el.classList.add('visible'));
 </script>
